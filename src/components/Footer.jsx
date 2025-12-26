@@ -1,133 +1,150 @@
 import React from 'react';
+import footerBg from '../assets/heart-bg3.png';
 
 const Footer = () => {
     return (
-        <footer style={styles.footer}>
-            <div className="container" style={styles.container}>
-                <div style={styles.top}>
-                    <div style={styles.brand}>
-                        <div style={styles.logo}>
-                            <span style={styles.logoText}>LOGI</span>
-                            <span style={{ color: 'var(--color-primary)' }}>TECH</span>
-                        </div>
-                        <p style={styles.desc}>
-                            Revolutionizing logistics with AI-driven solutions for a faster, smarter world.
+        <footer className="ft_section">
+            <div className="ft_background_circle"></div>
+            <div className="ft_grid_pattern"></div>
+
+            <div className="ft_container">
+                <div className="ft_main">
+                    {/* Company Info */}
+                    <div className="ft_company_info">
+                        <a href="#" className="ft_logo">OneMyl</a>
+                        <p className="ft_description">
+                            We deliver intelligent logistics solutions that drive efficiency and create
+                            competitive advantages for modern businesses worldwide.
                         </p>
+                        <div className="ft_social">
+                            <a href="#" className="ft_social_link">
+                                <i className="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="#" className="ft_social_link">
+                                <i className="fab fa-twitter"></i>
+                            </a>
+                            <a href="#" className="ft_social_link">
+                                <i className="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" className="ft_social_link">
+                                <i className="fab fa-instagram"></i>
+                            </a>
+                        </div>
                     </div>
 
-                    <div style={styles.links}>
-                        <div style={styles.col}>
-                            <h4 style={styles.colTitle}>Company</h4>
-                            <a href="#" style={styles.link}>About Us</a>
-                            <a href="#" style={styles.link}>Careers</a>
-                            <a href="#" style={styles.link}>News</a>
-                        </div>
-                        <div style={styles.col}>
-                            <h4 style={styles.colTitle}>Services</h4>
-                            <a href="#" style={styles.link}>Express</a>
-                            <a href="#" style={styles.link}>Freight</a>
-                            <a href="#" style={styles.link}>Warehousing</a>
-                        </div>
-                        <div style={styles.col}>
-                            <h4 style={styles.colTitle}>Support</h4>
-                            <a href="#" style={styles.link}>Help Center</a>
-                            <a href="#" style={styles.link}>Contact Us</a>
-                            <a href="#" style={styles.link}>Track Package</a>
-                        </div>
+                    {/* Quick Links */}
+                    <div className="ft_links_column">
+                        <h4 className="ft_column_title">Quick Links</h4>
+                        <ul className="ft_links">
+                            <li className="ft_link_item">
+                                <a href="#" className="ft_link">
+                                    <i className="fas fa-chevron-right ft_link_icon"></i>
+                                    About Us
+                                </a>
+                            </li>
+                            <li className="ft_link_item">
+                                <a href="#" className="ft_link">
+                                    <i className="fas fa-chevron-right ft_link_icon"></i>
+                                    Careers
+                                </a>
+                            </li>
+                            <li className="ft_link_item">
+                                <a href="#" className="ft_link">
+                                    <i className="fas fa-chevron-right ft_link_icon"></i>
+                                    News & Blog
+                                </a>
+                            </li>
+                            <li className="ft_link_item">
+                                <a href="#" className="ft_link">
+                                    <i className="fas fa-chevron-right ft_link_icon"></i>
+                                    Case Studies
+                                </a>
+                            </li>
+                            <li className="ft_link_item">
+                                <a href="#" className="ft_link">
+                                    <i className="fas fa-chevron-right ft_link_icon"></i>
+                                    Investor Relations
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    {/* Services */}
+                    <div className="ft_links_column">
+                        <h4 className="ft_column_title">Our Services</h4>
+                        <ul className="ft_links">
+                            <li className="ft_link_item">
+                                <a href="#" className="ft_link">
+                                    <i className="fas fa-chevron-right ft_link_icon"></i>
+                                    Domestic Shipping
+                                </a>
+                            </li>
+                            <li className="ft_link_item">
+                                <a href="#" className="ft_link">
+                                    <i className="fas fa-chevron-right ft_link_icon"></i>
+                                    International Freight
+                                </a>
+                            </li>
+                            <li className="ft_link_item">
+                                <a href="#" className="ft_link">
+                                    <i className="fas fa-chevron-right ft_link_icon"></i>
+                                    Warehousing
+                                </a>
+                            </li>
+                            <li className="ft_link_item">
+                                <a href="#" className="ft_link">
+                                    <i className="fas fa-chevron-right ft_link_icon"></i>
+                                    Supply Chain
+                                </a>
+                            </li>
+                            <li className="ft_link_item">
+                                <a href="#" className="ft_link">
+                                    <i className="fas fa-chevron-right ft_link_icon"></i>
+                                    Customs Brokerage
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    {/* Contact Info */}
+                    <div className="ft_contact_column">
+                        <h4 className="ft_column_title">Contact Info</h4>
+                        <ul className="ft_contact_info">
+                            <li className="ft_contact_item">
+                                <div className="ft_contact_icon">
+                                    <i className="fas fa-phone"></i>
+                                </div>
+                                <div className="ft_contact_text">
+                                    <div className="ft_contact_label">Phone</div>
+                                    <div className="ft_contact_value">+91 9876543210</div>
+                                </div>
+                            </li>
+                            <li className="ft_contact_item">
+                                <div className="ft_contact_icon">
+                                    <i className="fas fa-envelope"></i>
+                                </div>
+                                <div className="ft_contact_text">
+                                    <div className="ft_contact_label">Email</div>
+                                    <div className="ft_contact_value">support@onemyl.com    </div>
+                                </div>
+                            </li>
+                        </ul>
                     </div>
                 </div>
 
-                <div style={styles.bottom}>
-                    <p style={styles.copyright}>© 2024 LogiTech Inc. All rights reserved.</p>
-                    <div style={styles.socials}>
-                        <a href="#" style={styles.socialLink}>Twitter</a>
-                        <a href="#" style={styles.socialLink}>LinkedIn</a>
-                        <a href="#" style={styles.socialLink}>Instagram</a>
+                {/* Bottom Section */}
+                <div className="ft_bottom">
+                    {/* <img src={footerBg} alt="Footer Background" style={{ width: '100%', height: 'auto', display: 'block', borderRadius: '12px' }} /> */}
+                    <div className="ft_copyright">
+                        © 2025 One Myl. All rights reserved.
+                    </div>
+                    <div className="ft_legal">
+                        <img src={footerBg} alt="Footer Decoration" style={{ maxWidth: '150px', height: 'auto', display: 'block' }} />
                     </div>
                 </div>
             </div>
         </footer>
     );
-};
-
-const styles = {
-    footer: {
-        background: '#f1f5f9',
-        padding: '80px 0 40px',
-        borderTop: '1px solid rgba(0, 0, 0, 0.05)',
-    },
-    container: {
-        display: 'flex',
-        flexDirection: 'column',
-        gap: '60px',
-    },
-    top: {
-        display: 'flex',
-        justifyContent: 'space-between',
-        flexWrap: 'wrap',
-        gap: '40px',
-    },
-    brand: {
-        maxWidth: '300px',
-    },
-    logo: {
-        fontSize: '1.5rem',
-        fontWeight: '800',
-        letterSpacing: '1px',
-        color: 'var(--color-text)',
-        marginBottom: '20px',
-    },
-    logoText: {
-        color: 'var(--color-text)',
-    },
-    desc: {
-        color: 'var(--color-text-muted)',
-        fontSize: '0.95rem',
-        lineHeight: '1.6',
-    },
-    links: {
-        display: 'flex',
-        gap: '60px',
-        flexWrap: 'wrap',
-    },
-    col: {
-        display: 'flex',
-        flexDirection: 'column',
-        gap: '16px',
-    },
-    colTitle: {
-        color: 'var(--color-text)',
-        fontSize: '1rem',
-        fontWeight: '600',
-        marginBottom: '8px',
-    },
-    link: {
-        color: 'var(--color-text-muted)',
-        fontSize: '0.9rem',
-        transition: 'color 0.2s',
-    },
-    bottom: {
-        display: 'flex',
-        justifyContent: 'space-between',
-        alignItems: 'center',
-        paddingTop: '40px',
-        borderTop: '1px solid rgba(0, 0, 0, 0.05)',
-        flexWrap: 'wrap',
-        gap: '20px',
-    },
-    copyright: {
-        color: 'var(--color-text-muted)',
-        fontSize: '0.85rem',
-    },
-    socials: {
-        display: 'flex',
-        gap: '24px',
-    },
-    socialLink: {
-        color: 'var(--color-text-muted)',
-        fontSize: '0.85rem',
-        transition: 'color 0.2s',
-    }
 };
 
 export default Footer;

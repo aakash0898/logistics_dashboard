@@ -29,26 +29,47 @@ const statsData = [
 ];
 
 const Stats = () => {
+    React.useEffect(() => {
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                } else {
+                    entry.target.classList.remove('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        const cards = document.querySelectorAll('.stats-card');
+        cards.forEach(card => observer.observe(card));
+
+        return () => observer.disconnect();
+    }, []);
+
     return (
         <section style={styles.section}>
             <div className="container">
                 <div style={styles.header}>
                     <h2 style={styles.title}>
                         Flexibility, Reliability and Scale <br />
-                        <span style={styles.highlight}>The Answer is LogiTech</span>
+                        <span style={styles.highlight}>The Answer is OneMyl</span>
                     </h2>
                     <div style={styles.underline}></div>
                 </div>
 
-                <div style={styles.timeline}>
-                    <div style={styles.line}></div>
+                <div className="stats-grid">
                     {statsData.map((stat, index) => (
-                        <div key={index} style={styles.item}>
-                            <div style={styles.iconBox}>
-                                <span style={styles.icon}>{stat.icon}</span>
+                        <div key={index} className="stats-card fade-up" style={{ transitionDelay: `${index * 200}ms` }}>
+                            <div className="stats-icon-box">
+                                <span className="stats-icon">{stat.icon}</span>
                             </div>
-                            <h3 style={styles.value}>{stat.value}</h3>
-                            <p style={styles.label}>{stat.label}</p>
+                            <div className="stats-content">
+                                <h3 className="stats-value">{stat.value}</h3>
+                                <p className="stats-label">{stat.label}</p>
+                            </div>
+                            <div className="stats-arrow">
+                                <i className="fas fa-arrow-right"></i>
+                            </div>
                         </div>
                     ))}
                 </div>
@@ -60,7 +81,11 @@ const Stats = () => {
 const styles = {
     section: {
         padding: '100px 0',
+        borderRadius: '20px',
         background: '#fff',
+        // background: 'rgb(212, 5, 17',
+        // background: 'linear-gradient(90deg, rgb(255, 204, 0, 1) 0%, rgba(212, 5, 17, 1) 100%)',
+        // boxShadow: '0 25px 40px rgba(0,0,0,0.9)',
     },
     header: {
         marginBottom: '80px',
@@ -97,7 +122,7 @@ const styles = {
         height: '2px',
         background: '#e2e8f0',
         zIndex: 0,
-        display: 'none', // Hidden on mobile, shown on desktop via media query if needed, but for now simple flex
+        display: 'none',
     },
     item: {
         flex: 1,

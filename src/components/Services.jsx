@@ -24,7 +24,7 @@ const Services = () => {
       <div className="container">
         <div style={styles.header}>
           <h2 style={styles.title}>
-            LogiTech's <span style={{ fontWeight: '700' }}>suite of solutions for</span>
+            OneMyl's <span style={{ fontWeight: '700' }}>suite of solutions for</span>
           </h2>
           <div style={styles.underline}></div>
         </div>
@@ -49,6 +49,7 @@ const styles = {
     padding: '100px 0',
     background: '#0a0e17', // Dark background for this section as per reference 3
     color: '#fff',
+    borderRadius: '20px',
   },
   header: {
     marginBottom: '60px',
